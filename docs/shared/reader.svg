@@ -1,79 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="370" viewBox="0 0 520 370" font-family="system-ui,sans-serif" fill="#fbf9ff">
-  <defs>
-    <linearGradient id="rim" x2=".3" y2="1">
-      <stop stop-color="#d8d1ee"/><stop offset=".18" stop-color="#797590"/><stop offset=".48" stop-color="#38354b"/><stop offset=".9" stop-color="#9992b5"/><stop offset="1" stop-color="#49455a"/>
-    </linearGradient>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#483396"/><stop offset=".45" stop-color="#a884f4"/><stop offset=".81" stop-color="#ffacb0"/>
-    </linearGradient>
-    <path id="spark" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
-    <path id="pine" d="M0-44L-7-26L-4-27L-10-15L-6-17L-14-1H14L6-17L10-15L4-27L7-26Z"/>
-    <clipPath id="page"><rect width="164" height="138" rx="11"/></clipPath>
-  </defs>
-  <g fill="none" stroke="#bba7ff" opacity=".22">
-    <ellipse cx="260" cy="185" rx="227" ry="108" transform="rotate(-18 260 185)" stroke-dasharray="3 6"/>
-    <circle cx="260" cy="185" r="155" opacity=".45"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 172" font-family="system-ui, sans-serif" font-size="14" fill="#191c21">
+  <text x="20" y="32" font-size="18" font-weight="650">Library</text>
+  <text x="340" y="32" text-anchor="end" fill="#505968">Local file</text>
+  <path stroke="#dce1e8" d="M20 48.5H340"/>
+  <g stroke="#808997" stroke-linejoin="round" fill="#e5e9ef">
+    <rect x="20" y="66" width="66" height="88" rx="4" fill="white"/>
+    <path d="M26 72H80V107H26ZM26 112H46V148H26ZM51 112H80V148H51Z"/>
   </g>
-  <g fill="#bba7ff">
-    <use href="#spark" x="109" y="53"/><use href="#spark" transform="translate(73 272) scale(1.2)"/><use href="#spark" transform="translate(88 260) scale(.55)"/>
-    <use href="#spark" x="454" y="144"/><use href="#spark" transform="translate(432 307) scale(.7)"/>
-    <circle cx="396" cy="117" r="3"/><circle cx="112" cy="316" r="2"/><circle cx="467" cy="282" r="2"/>
-  </g>
-  <g transform="translate(52 110) rotate(-12 36 41)" stroke="#231d36" stroke-width="2.5" stroke-linejoin="round">
-    <rect x="8" y="8" width="66" height="81" rx="7" fill="#73629f"/>
-    <rect x="4" y="4" width="66" height="81" rx="7" fill="#a990f1"/>
-    <path d="M7 0H46L66 20V74Q66 81 59 81H7Q0 81 0 74V7Q0 0 7 0Z" fill="#e7dfff"/>
-    <path d="M46 0V15Q46 20 51 20H66" fill="#ae91ff"/>
-    <path d="M10 11H36V20L10 28ZM10 34L56 21V50H10Z" fill="#9e7fee"/>
-    <circle cx="42" cy="36" r="6" fill="#ffdea5" stroke="none"/>
-    <path d="M10 48L25 36L39 47L49 42L56 48" fill="#352765"/>
-    <text x="33" y="70" text-anchor="middle" font-weight="800" font-size="16" letter-spacing="1" stroke="none" fill="#302449">CBZ</text>
-  </g>
-  <g transform="translate(420 69) rotate(14)" stroke="#2f2545" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M-18 31V-27H18V31L0 18Z" fill="#ae8bf6"/>
-    <path d="M-15-24H15M-15-22V24" fill="none" stroke="#dac8ff"/>
-    <use href="#spark" stroke="none" fill="#fff2db" y="-5"/>
-  </g>
-  <!-- Handset -->
-  <path d="M160 71v15m0 14v25m0 10v25m200-60v44" stroke="#9690aa" stroke-width="4" stroke-linecap="round"/>
-  <rect x="161" y="9" width="198" height="352" rx="33" fill="#09090d" stroke="url(#rim)" stroke-width="3"/>
-  <rect x="167" y="15" width="186" height="340" rx="27" fill="#201e2b"/>
-  <rect x="232" y="21" width="56" height="15" rx="8" fill="#08070c"/>
-  <text x="186" y="32" font-size="10" font-weight="700">9:41</text>
-  <path d="M306 26Q311 22 316 26L311 32Z"/>
-  <rect x="320" y="25" width="13" height="6" rx="1.5" fill="none" stroke="white"/><rect x="321" y="26" width="11" height="4" rx="1"/>
-  <rect x="229" y="346" width="62" height="3" rx="2"/>
-  <text x="180" y="66" font-size="21" font-weight="700">Library</text>
-  <circle cx="329" cy="58" r="11" fill="#413856"/><path d="M324 58h10m-5-5v10" stroke="#dac9ff" stroke-linecap="round" stroke-width="2"/>
-  <!-- Afterlight: fire lookout at dusk -->
-  <g transform="translate(178 78)" clip-path="url(#page)">
-    <path fill="url(#sky)" d="M0 0H164V138H0Z"/>
-    <circle cx="107" cy="54" r="36" fill="#ffdebb" opacity=".17"/><circle cx="107" cy="54" r="28" fill="#ffe5bd"/>
-    <path d="M0 57L20 72L64 44L89 61L100 58L129 77L164 42V138H0Z" fill="#9971d1"/>
-    <path d="M0 54L32 73L48 70L88 94L128 60L137 64L164 37V138H0Z" fill="#61469f"/>
-    <path d="M0 61L64 88L103 98L131 80L164 72V138H0Z" fill="#42307e"/>
-    <path d="M0 88L74 97L110 114L164 90V138H0Z" fill="#2e245b"/>
-    <g fill="#181533">
-      <path d="M0 85L28 87L46 84L69 90L81 111L119 126L164 104V138H0Z"/>
-      <use href="#pine" x="7" y="99"/><use href="#pine" transform="translate(22 94) scale(.52)"/><use href="#pine" transform="translate(78 112) scale(.56)"/>
-      <use href="#pine" transform="translate(162 131) scale(1.7)"/><use href="#pine" x="143" y="127"/><use href="#pine" transform="translate(129 129) scale(.6)"/>
-      <path d="M36 56L50 48L64 56H60V68H40V56Z"/>
-      <path stroke="#181533" stroke-width="3" d="M34 68H66M42 68L39 88M58 68L61 88M42 68L60 88M58 68L40 88"/>
-      <path d="M50 50V38M35 68V63H65V68" stroke="#181533" fill="none"/>
-    </g>
-    <path stroke="#ffce88" stroke-width="5" d="M42 60h4m1 0h5m1 0h5"/>
-    <path stroke="#ffefe2" d="M46 28L72 11M116 14l9-6"/>
-    <use href="#spark" transform="translate(46 28) scale(.55)"/><use href="#spark" transform="translate(147 31) scale(.37)"/>
-    <circle cx="18" cy="36" r="1"/><circle cx="77" cy="23" r="1"/><circle cx="94" cy="12" r="1"/><circle cx="31" cy="10" r="1"/>
-  </g>
-  <text x="179" y="241" font-weight="700" font-size="18">Afterlight</text>
-  <text x="179" y="261" fill="#ccc6dc" font-size="13">Issue 1 · Page 42 of 96</text>
-  <rect x="179" y="272" width="162" height="5" rx="2.5" fill="#514b67"/><rect x="179" y="272" width="71" height="5" rx="2.5" fill="#bba7ff"/>
-  <rect x="178" y="292" width="164" height="36" rx="12" fill="#bba7ff"/>
-  <text x="260" y="315" font-size="15" font-weight="700" text-anchor="middle" fill="#231933">Resume</text>
-  <g fill="#d1bfff" font-size="16" font-weight="600" text-anchor="middle">
-    <text x="87" y="224">Local file</text>
-    <text x="434" y="216">Saved<tspan x="434" dy="20">place</tspan></text>
-    <path d="M436 249Q426 290 250 275" stroke="#d1bfff" stroke-width="1.6" fill="none"/><circle cx="250" cy="275" r="4"/>
-  </g>
+  <text x="104" y="82" font-size="17" font-weight="600">Afterlight</text>
+  <text x="104" y="105" fill="#505968">Issue 1 · CBZ</text>
+  <path stroke="#dce1e8" stroke-width="5" stroke-linecap="round" d="M107 122H337"/>
+  <path stroke="#1559bc" stroke-width="5" stroke-linecap="round" d="M107 122H208"/>
+  <text x="104" y="149" fill="#505968">Page 42 of 96</text>
+  <text x="340" y="149" text-anchor="end" fill="#1559bc" font-weight="600">Resume</text>
 </svg>
