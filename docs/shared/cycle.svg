@@ -1,65 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="370" viewBox="0 0 520 370" font-family="system-ui,sans-serif" fill="#fbf9ff">
-  <defs>
-    <linearGradient id="rim" x2=".3" y2="1">
-      <stop stop-color="#d1eee9"/><stop offset=".18" stop-color="#797590"/><stop offset=".48" stop-color="#38354b"/><stop offset=".9" stop-color="#91b7b0"/><stop offset="1" stop-color="#49455a"/>
-    </linearGradient>
-    <path id="spark" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
-  </defs>
-  <g fill="none" stroke="#80e3ca" opacity=".22">
-    <ellipse cx="260" cy="185" rx="227" ry="108" transform="rotate(-18 260 185)" stroke-dasharray="3 6"/>
-    <circle cx="260" cy="185" r="155" opacity=".45"/>
-  </g>
-  <g fill="#80e3ca">
-    <use href="#spark" x="109" y="53"/><use href="#spark" transform="translate(73 272) scale(1.2)"/><use href="#spark" transform="translate(88 260) scale(.55)"/>
-    <use href="#spark" x="454" y="144"/><use href="#spark" transform="translate(432 307) scale(.7)"/>
-    <circle cx="396" cy="117" r="3"/><circle cx="112" cy="316" r="2"/><circle cx="467" cy="282" r="2"/>
-  </g>
-  <g transform="translate(47 102) rotate(-12 40 38)" stroke="#152e2b" stroke-width="2.8" stroke-linejoin="round">
-    <rect x="2" y="6" width="76" height="72" rx="10" fill="#5eb6a0"/>
-    <rect width="76" height="72" rx="10" fill="#d9fff3"/>
-    <path d="M0 24V10Q0 0 10 0H66Q76 0 76 10V24Z" fill="#70dfc3"/>
-    <rect x="16" y="-7" width="8" height="20" rx="4" fill="#fff1cd"/><rect x="52" y="-7" width="8" height="20" rx="4" fill="#fff1cd"/>
-    <path d="M38 60C34 56 20 48 24 39Q29 30 38 39Q47 30 52 39C56 48 42 56 38 60Z" fill="#ffae9c"/>
-  </g>
-  <g transform="translate(423 74) rotate(13)" stroke="#152e2b" stroke-width="2.8" stroke-linejoin="round">
-    <path d="M-17 0V-16A17 17 0 0 1 17-16V0H8V-16A8 8 0 0 0-8-16V0Z" fill="#e2fff7"/>
-    <rect x="-26" y="-5" width="52" height="40" rx="9" fill="#72d7bf"/>
-    <path d="M-22 20V5Q-22-1-16-1H15" stroke="#bffff0" fill="none" stroke-linecap="round"/>
-    <circle cy="12" r="4" fill="#152e2b"/><path stroke-width="5" stroke-linecap="round" d="M0 12V22"/>
-  </g>
-  <!-- Handset -->
-  <path d="M160 71v15m0 14v25m0 10v25m200-60v44" stroke="#9690aa" stroke-width="4" stroke-linecap="round"/>
-  <rect x="161" y="9" width="198" height="352" rx="33" fill="#09090d" stroke="url(#rim)" stroke-width="3"/>
-  <rect x="167" y="15" width="186" height="340" rx="27" fill="#1b2929"/>
-  <rect x="232" y="21" width="56" height="15" rx="8" fill="#08070c"/>
-  <text x="186" y="32" font-size="10" font-weight="700">9:41</text>
-  <path d="M306 26Q311 22 316 26L311 32Z"/>
-  <rect x="320" y="25" width="13" height="6" rx="1.5" fill="none" stroke="white"/><rect x="321" y="26" width="11" height="4" rx="1"/>
-  <rect x="229" y="346" width="62" height="3" rx="2"/>
-  <text x="180" y="66" font-size="21" font-weight="700">Daily log</text>
-  <path d="M324 57v-3a5 5 0 0 1 10 0v3" stroke="#80e3ca" stroke-width="2" fill="none"/><rect x="321" y="56" width="16" height="12" rx="3" fill="#80e3ca"/>
-  <circle cx="329" cy="62" r="2" fill="#182623"/>
-  <rect x="178" y="78" width="164" height="99" rx="11" fill="#2b403e"/>
-  <text x="260" y="102" font-weight="700" font-size="15" text-anchor="middle">June</text>
-  <path d="M200 91l-5 5 5 5m120-10 5 5-5 5" stroke="#80e3ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <g text-anchor="middle" font-size="12" fill="#cae0da">
-    <text x="194" y="126">M</text><text x="216" y="126">T</text><text x="238" y="126">W</text><text x="260" y="126">T</text><text x="282" y="126">F</text><text x="304" y="126">S</text><text x="326" y="126">S</text>
-    <rect x="249" y="134" width="22" height="31" rx="11" fill="#80e3ca"/>
-    <g font-size="14" font-weight="650" fill="white">
-      <text x="194" y="154">2</text><text x="216" y="154">3</text><text x="238" y="154">4</text><text x="260" y="154" fill="#142422">5</text><text x="282" y="154">6</text><text x="304" y="154">7</text><text x="326" y="154">8</text>
-    </g>
-  </g>
-  <text x="179" y="203" font-size="16" font-weight="700">Thursday, June 5</text>
-  <rect x="178" y="217" width="164" height="41" rx="11" fill="#2b403e"/>
-  <path d="M194 227C193 232 187 236 187 240A7 7 0 1 0 201 240C201 236 195 232 194 227Z" fill="#ffae9c"/>
-  <text x="208" y="242" font-size="13" font-weight="550">Period start</text>
-  <rect x="302" y="228" width="31" height="19" rx="10" fill="#80e3ca"/><circle cx="323" cy="237.5" r="7.5"/>
-  <text x="260" y="280" font-size="13" fill="#b6d5cd" text-anchor="middle">Only on this device</text>
-  <rect x="178" y="292" width="164" height="36" rx="12" fill="#80e3ca"/>
-  <text x="260" y="315" font-size="15" font-weight="700" text-anchor="middle" fill="#122822">Save entry</text>
-  <g fill="#9aeed9" font-size="16" font-weight="600" text-anchor="middle">
-    <text x="87" y="213">Pick a date</text>
-    <text x="434" y="216">Private<tspan x="434" dy="20">by default</tspan></text>
-    <path d="M436 249Q426 283 331 275" stroke="#9aeed9" stroke-width="1.6" fill="none"/><circle cx="331" cy="275" r="4"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 172" font-family="system-ui, sans-serif" font-size="14" fill="#191c21">
+  <text x="20" y="32" font-size="18" font-weight="650">Daily log</text>
+  <text x="340" y="32" text-anchor="end" fill="#1559bc" font-weight="600">Save entry</text>
+  <path stroke="#dce1e8" d="M20 48.5H340"/>
+  <text x="20" y="78" font-weight="600">June</text>
+  <circle cx="212" cy="73" r="16" fill="#1559bc"/>
+  <text x="92 132 172 212 252 292 332" y="78" text-anchor="middle">234<tspan fill="white" font-weight="600">5</tspan>678</text>
+  <text x="20" y="119" font-size="16" font-weight="550">Period start</text>
+  <rect x="300" y="98" width="40" height="24" rx="12" fill="#1559bc"/>
+  <circle cx="328" cy="110" r="9" fill="white"/>
+  <text x="20" y="149" fill="#505968">Only on this device</text>
 </svg>
