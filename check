@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+sh -n check
+git diff --check
+git diff --cached --check
+for doc in README.md AGENTS.md PROGRESS.md; do
+    grep -q '^# .' "$doc" || { echo "Missing heading in $doc" >&2; exit 1; }
+done
+if grep -n '[[:blank:]]$' check check.cjs .github/workflows/check.yml .gitignore *.md; then
+    echo 'Trailing whitespace' >&2
+    exit 1
+fi
+echo 'PASS: shell syntax, whitespace and Markdown headings'
+node check.cjs
